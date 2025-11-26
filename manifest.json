@@ -1,0 +1,26 @@
+{
+  "manifest_version": 2,
+  "version": "1.1.0",
+  "name": "Nord Orange",
+  "theme": {
+    "colors": {
+      "toolbar": "rgb(59, 66, 82)",
+      "toolbar_text": "rgb(211, 211, 211)",
+      "frame": "rgb(46, 52, 64)",
+      "tab_background_text": "rgb(198, 198, 203)",
+      "toolbar_field": "rgb(46, 52, 64)",
+      "toolbar_field_text": "rgb(228, 228, 228)",
+      "tab_line": "rgba(255, 162, 103, 0.68)",
+      "popup": "rgb(67, 76, 94)",
+      "popup_text": "rgb(255, 255, 255)",
+      "ntp_text": "rgb(255, 255, 255)",
+      "tab_loading": "rgba(255, 162, 103, 0.68)",
+      "toolbar_field_highlight": "rgba(255, 162, 103, 0.68)"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{227b60a3-be65-4d75-bacc-0fcd14a050c5}"
+    }
+  }
+}
